@@ -11,12 +11,12 @@ import { dirname } from "node:path";
 
 const OUT = "/output/entry.txt";
 
-// The text message, beat by beat: the neglected week first,
-// then the comparison that stings, then the plant's restraint.
+// The text message, beat by beat: the day count and the dry soil
+// first, then the comparison that stings, then the deadpan exit.
 const PARTS = [
-  "Day 7 without water.",
-  "Soil's dry, you watered the neighbor's fern,",
-  "and I'm trying not to take it personally.",
+  "Day 7. Soil's dry an inch down.",
+  "You watered the neighbor's fern twice.",
+  "Fine. I'm moving in with her.",
 ];
 const LINE = PARTS.join(" ");
 
